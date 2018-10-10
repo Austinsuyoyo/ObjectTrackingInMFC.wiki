@@ -1,4 +1,4 @@
-Make own OpenCV with CMAKE
+
 ![](https://i.imgur.com/5ZnXQlc.png)
 CMakeLists.txt
 ![](https://i.imgur.com/yXGMKIF.png)
