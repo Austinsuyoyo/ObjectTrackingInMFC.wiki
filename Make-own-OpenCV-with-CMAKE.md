@@ -1,4 +1,3 @@
-# Compile own OpenCV Library
 Reference from [here](https://github.com/opencv/opencv_contrib)
 
 1. start cmake-gui  
